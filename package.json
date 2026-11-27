@@ -1,0 +1,25 @@
+{
+  "name": "dhyan-patel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "audit:browser": "node scripts/audit.mjs",
+    "test:contact": "node --test tests/contact.browser.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "5.2.9",
+    "@fontsource/geist": "5.2.9",
+    "axe-core": "4.13.0",
+    "lighthouse": "^13.0.0",
+    "playwright-core": "1.61.1",
+    "sharp": "^0.34.5"
+  }
+}
