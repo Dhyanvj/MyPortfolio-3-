@@ -12,6 +12,7 @@
 | **Location** | London, United Kingdom |
 | **Live Portfolio** | [dhyan-nilesh-patel.netlify.app](https://dhyan-nilesh-patel.netlify.app/) |
 | **GitHub** | [github.com/Dhyanvj](https://github.com/Dhyanvj?tab=repositories) |
+| **Portfolio Source Code** | [github.com/Dhyanvj/MyPortfolio-3-](https://github.com/Dhyanvj/MyPortfolio-3-) |
 | **LinkedIn** | [linkedin.com/in/dhyan-nileshpatel-7b660916b](https://www.linkedin.com/in/dhyan-nileshpatel-7b660916b) |
 | **Email** | [dhyan3004@outlook.com](mailto:dhyan3004@outlook.com) |
 | **CV / Résumé** | [CV_Dhyan_Patel.pdf](CV_Dhyan_Patel.pdf) |
@@ -370,6 +371,7 @@ On submission the form sends two emails via **EmailJS**: a "Contact Us" message 
 
 ### Tech & Design
 - **Stack:** Vanilla HTML5, CSS3, JavaScript (no framework); hosted on Netlify
+- **Repository:** [github.com/Dhyanvj/MyPortfolio-3-](https://github.com/Dhyanvj/MyPortfolio-3-) — clone with `git clone https://github.com/Dhyanvj/MyPortfolio-3-.git`
 - **Contact service:** [EmailJS](https://www.emailjs.com/) (`@emailjs/browser` v4 via jsDelivr CDN)
 - **Fonts:** [Inter](https://fonts.google.com/specimen/Inter) (body), [Fraunces](https://fonts.google.com/specimen/Fraunces) (display headings), Cal Sans — via Google Fonts
 - **Colour palette:** Indigo `#6366f1` → Violet `#8b5cf6` → Fuchsia `#d946ef` gradient, with accent blue `#3b82f6` and cyan `#06b6d4` on a white / slate background
